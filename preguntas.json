@@ -29,6 +29,247 @@
       "pregunta": "¿Qué animal protagoniza el famoso meme 'Cheems'?",
       "opciones": ["Un perro (Shiba Inu)", "Un gato", "Un mapache", "Un oso"],
       "correcta": "Un perro (Shiba Inu)"
+    },
+  
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Quién dirigió la película Jurassic Park?",
+      "opciones": ["Steven Spielberg", "James Cameron", "Christopher Nolan", "Tim Burton"],
+      "correcta": "Steven Spielberg"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Cómo se llama el protagonista de la saga Piratas del Caribe?",
+      "opciones": ["Jack Sparrow", "Will Turner", "Héctor Barbossa", "Davy Jones"],
+      "correcta": "Jack Sparrow"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Qué personaje dice la frase 'Yo soy tu padre' en Star Wars?",
+      "opciones": ["Darth Vader", "Luke Skywalker", "Yoda", "Obi-Wan Kenobi"],
+      "correcta": "Darth Vader"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿En qué película aparece el personaje Forrest Gump?",
+      "opciones": ["Forrest Gump", "Náufrago", "El fundador", "Milagros inesperados"],
+      "correcta": "Forrest Gump"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Cómo se llama el muñeco protagonista de Toy Story?",
+      "opciones": ["Woody", "Buzz Lightyear", "Rex", "Forky"],
+      "correcta": "Woody"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Qué actriz interpretó a Hermione Granger en Harry Potter?",
+      "opciones": ["Emma Watson", "Emma Stone", "Jennifer Lawrence", "Natalie Portman"],
+      "correcta": "Emma Watson"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Cuál es el nombre del reino de Elsa en Frozen?",
+      "opciones": ["Arendelle", "Narnia", "Genovia", "Corona"],
+      "correcta": "Arendelle"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Qué película ganó el Oscar a mejor película en 2020?",
+      "opciones": ["Parásitos", "Joker", "1917", "Érase una vez en Hollywood"],
+      "correcta": "Parásitos"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿Cómo se llama el león protagonista de El Rey León?",
+      "opciones": ["Simba", "Mufasa", "Scar", "Timon"],
+      "correcta": "Simba"
+    },
+    {
+      "categoria": "Cine",
+      "pregunta": "¿En qué ciudad ficticia vive Batman?",
+      "opciones": ["Gotham", "Metrópolis", "Star City", "Central City"],
+      "correcta": "Gotham"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Cuántos jugadores tiene un equipo de fútbol en el campo al comenzar un partido?",
+      "opciones": ["11", "10", "12", "9"],
+      "correcta": "11"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué futbolista es conocido como O Rei?",
+      "opciones": ["Pelé", "Maradona", "Ronaldo", "Ronaldinho"],
+      "correcta": "Pelé"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿En qué país nació Lionel Messi?",
+      "opciones": ["Argentina", "España", "Brasil", "Uruguay"],
+      "correcta": "Argentina"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué selección ganó el Mundial de 2018?",
+      "opciones": ["Francia", "Croacia", "Alemania", "Brasil"],
+      "correcta": "Francia"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué club argentino es conocido como el Millonario?",
+      "opciones": ["River Plate", "Boca Juniors", "Racing Club", "Independiente"],
+      "correcta": "River Plate"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué país organizó el primer Mundial de fútbol en 1930?",
+      "opciones": ["Uruguay", "Italia", "Brasil", "Argentina"],
+      "correcta": "Uruguay"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Cuánto dura un partido de fútbol profesional sin contar el tiempo adicional?",
+      "opciones": ["90 minutos", "80 minutos", "100 minutos", "60 minutos"],
+      "correcta": "90 minutos"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué jugador portugués es conocido como CR7?",
+      "opciones": ["Cristiano Ronaldo", "Luis Figo", "Bruno Fernandes", "Bernardo Silva"],
+      "correcta": "Cristiano Ronaldo"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué selección ganó el Mundial de 2014?",
+      "opciones": ["Alemania", "Argentina", "Brasil", "Países Bajos"],
+      "correcta": "Alemania"
+    },
+    {
+      "categoria": "Fútbol",
+      "pregunta": "¿Qué tarjeta utiliza el árbitro para expulsar a un jugador?",
+      "opciones": ["Roja", "Amarilla", "Azul", "Verde"],
+      "correcta": "Roja"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuál es el planeta más cercano al Sol?",
+      "opciones": ["Mercurio", "Venus", "Marte", "Tierra"],
+      "correcta": "Mercurio"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuántos lados tiene un hexágono?",
+      "opciones": ["6", "5", "7", "8"],
+      "correcta": "6"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuál es el idioma más hablado del mundo por cantidad de hablantes nativos?",
+      "opciones": ["Chino mandarín", "Inglés", "Español", "Hindi"],
+      "correcta": "Chino mandarín"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuántos huesos tiene aproximadamente un adulto humano?",
+      "opciones": ["206", "201", "215", "180"],
+      "correcta": "206"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuál es el metal cuyo símbolo químico es Au?",
+      "opciones": ["Oro", "Plata", "Aluminio", "Cobre"],
+      "correcta": "Oro"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿En qué continente se encuentra Egipto?",
+      "opciones": ["África", "Asia", "Europa", "América"],
+      "correcta": "África"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuántos colores tiene el arcoíris tradicionalmente?",
+      "opciones": ["7", "5", "6", "8"],
+      "correcta": "7"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Quién escribió Don Quijote de la Mancha?",
+      "opciones": ["Miguel de Cervantes", "Federico García Lorca", "Pablo Neruda", "Gabriel García Márquez"],
+      "correcta": "Miguel de Cervantes"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Cuál es el animal terrestre más rápido del mundo?",
+      "opciones": ["Guepardo", "León", "Caballo", "Leopardo"],
+      "correcta": "Guepardo"
+    },
+    {
+      "categoria": "Cultura General",
+      "pregunta": "¿Qué instrumento se utiliza para medir la temperatura?",
+      "opciones": ["Termómetro", "Barómetro", "Anemómetro", "Higrómetro"],
+      "correcta": "Termómetro"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué animal aparece en el meme 'Grumpy Cat'?",
+      "opciones": ["Un gato", "Un perro", "Un conejo", "Un hámster"],
+      "correcta": "Un gato"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué personaje aparece en el meme 'Disaster Girl'?",
+      "opciones": ["Una niña sonriendo frente a un incendio", "Un hombre bailando", "Un bebé llorando", "Un perro corriendo"],
+      "correcta": "Una niña sonriendo frente a un incendio"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué animal protagoniza el meme 'Doge'?",
+      "opciones": ["Un perro Shiba Inu", "Un gato persa", "Un zorro", "Un lobo"],
+      "correcta": "Un perro Shiba Inu"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué frase se asocia con el meme del perro en una habitación en llamas?",
+      "opciones": ["This is fine", "Oh no!", "Help me", "Good morning"],
+      "correcta": "This is fine"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué representa el meme 'Distracted Boyfriend'?",
+      "opciones": ["Un hombre mirando a otra mujer mientras está con su pareja", "Un hombre durmiendo", "Una pareja discutiendo", "Un hombre mirando el teléfono"],
+      "correcta": "Un hombre mirando a otra mujer mientras está con su pareja"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué animal protagoniza el meme 'Keyboard Cat'?",
+      "opciones": ["Un gato", "Un perro", "Un loro", "Un mono"],
+      "correcta": "Un gato"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué personaje aparece en el meme 'Success Kid'?",
+      "opciones": ["Un bebé con el puño cerrado", "Un anciano sonriendo", "Un perro saltando", "Un niño llorando"],
+      "correcta": "Un bebé con el puño cerrado"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué significa habitualmente la expresión 'LOL' en internet?",
+      "opciones": ["Reírse a carcajadas", "Estoy enojado", "No entiendo", "Hasta luego"],
+      "correcta": "Reírse a carcajadas"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué personaje se hizo viral con la frase 'Why so serious?'",
+      "opciones": ["El Joker", "Batman", "Superman", "Spider-Man"],
+      "correcta": "El Joker"
+    },
+    {
+      "categoria": "Memes",
+      "pregunta": "¿Qué representa habitualmente el meme 'NPC' en internet?",
+      "opciones": ["Una persona que actúa de forma repetitiva o poco espontánea", "Una persona famosa", "Un deportista profesional", "Un personaje de terror"],
+      "correcta": "Una persona que actúa de forma repetitiva o poco espontánea"
     }
   ]
 }
